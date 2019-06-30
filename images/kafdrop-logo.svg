@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="25mm"
+   height="25mm"
+   viewBox="0 0 25 25"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.4 (unknown)"
+   sodipodi:docname="kafdrop-logo.svg"
+   inkscape:export-filename="/home/emil/code/kafdrop.wiki/images/kafdrop-logo.png"
+   inkscape:export-xdpi="244.56"
+   inkscape:export-ydpi="244.56">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="4"
+     inkscape:cx="-6.8676468"
+     inkscape:cy="15.631092"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1680"
+     inkscape:window-height="1013"
+     inkscape:window-x="1680"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     showguides="false"
+     inkscape:snap-grids="true"
+     inkscape:object-nodes="true" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-5.2582855,-3.9856467)">
+    <path
+       sodipodi:nodetypes="csssssssc"
+       inkscape:connector-curvature="0"
+       id="path4980"
+       d="m 14.437776,11.160804 c 0,0 -0.331252,1.327609 -1.314759,2.6981 -0.433912,0.604647 -1.321438,1.815922 -2.341392,3.140963 -1.2918717,1.678295 -2.7370396,3.64516 -2.7370396,5.683327 0,2.296734 1.8200885,6.153456 6.3122286,6.153456 4.492138,0 6.511466,-3.296304 6.438244,-6.550881 -0.03625,-1.611348 -1.363127,-3.563424 -2.690666,-5.300293 -1.078128,-1.410554 -2.128169,-2.745098 -2.503827,-3.309045 -0.838219,-1.258351 -1.162789,-2.515627 -1.162789,-2.515627 z"
+       style="fill:#0093f6;fill-opacity:0.86274511;stroke:none;stroke-width:0.04963986;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="cccccc"
+       inkscape:connector-curvature="0"
+       id="path4982"
+       d="m 18.260482,14.526849 4.574987,-4.460874 6.32738,-0.0031 -8.115546,8.326211 C 19.913577,16.627536 19.37568,16.03402 18.260482,14.526856 Z"
+       style="fill:#401df3;fill-opacity:0.8627451;stroke:none;stroke-width:0.0282449px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="ccccc"
+       inkscape:connector-curvature="0"
+       id="path4984"
+       d="m 19.363246,28.831415 c 0,0 1.141327,-0.389437 2.048533,-1.863735 0.907209,-1.474296 0.877943,-2.614791 0.877943,-2.614791 l 3.837232,4.476567 z"
+       style="fill:#cb00e8;fill-opacity:0.8627451;stroke:none;stroke-width:0.0282449px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="ccccszcc"
+       inkscape:connector-curvature="0"
+       id="path4986"
+       d="M 7.154266,6.6620081 C 8.3780641,5.6992828 8.633765,4.1071468 8.633765,4.1071468 l 4.475947,0.00401 -0.0049,3.3006378 c 0,0 -0.05521,2.1915647 -0.67309,3.6996524 -0.883404,2.156176 -3.3588809,5.035963 -3.7872746,5.548485 -0.4283936,0.512525 -1.5096455,2.156802 -1.5096455,2.156802 z"
+       style="fill:#00f0fe;fill-opacity:0.8627451;stroke:none;stroke-width:0.03896461;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+</svg>
